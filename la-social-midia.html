@@ -1,0 +1,1443 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- SEO Title -->
+  <title>Agência de Marketing Digital em Mogi das Cruzes | Google Meu Negócio | LA Social Mídia</title>
+  <!-- Meta Description -->
+  <meta name="description" content="LA Social Mídia — Agência de marketing digital especializada em Google Meu Negócio, SEO local, Instagram, Videomaker e Tráfego Pago em Mogi das Cruzes. Apareça no Google e gere mais clientes todo dia." />
+  <!-- Keywords -->
+  <meta name="keywords" content="agência de marketing digital em Mogi das Cruzes, especialista em Google Meu Negócio Mogi, gestão de Instagram Mogi das Cruzes, tráfego pago Mogi, SEO local Mogi das Cruzes, LA Social Mídia" />
+  <!-- Open Graph -->
+  <meta property="og:title" content="LA Social Mídia | Marketing Digital em Mogi das Cruzes" />
+  <meta property="og:description" content="Se sua empresa não aparece no Google, ela não existe. Transforme seu perfil em uma máquina de gerar clientes." />
+  <meta property="og:type" content="website" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,300&display=swap" rel="stylesheet">
+
+  <style>
+    /* ==================== RESET & BASE ==================== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --black: #080808;
+      --off-black: #111111;
+      --dark: #1a1a1a;
+      --mid: #2d2d2d;
+      --border: #2a2a2a;
+      --subtle: #3d3d3d;
+      --muted: #777777;
+      --light: #b0b0b0;
+      --off-white: #e8e8e8;
+      --white: #f5f5f5;
+      --pure: #ffffff;
+      --accent: #ffffff;
+      --green: #25D366;
+      --font-display: 'Bebas Neue', sans-serif;
+      --font-body: 'DM Sans', sans-serif;
+      --easing: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    html { scroll-behavior: smooth; font-size: 16px; }
+
+    body {
+      background: var(--black);
+      color: var(--off-white);
+      font-family: var(--font-body);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* ==================== SELECTION ==================== */
+    ::selection { background: var(--white); color: var(--black); }
+
+    /* ==================== SCROLLBAR ==================== */
+    ::-webkit-scrollbar { width: 4px; }
+    ::-webkit-scrollbar-track { background: var(--black); }
+    ::-webkit-scrollbar-thumb { background: var(--subtle); border-radius: 2px; }
+
+    /* ==================== TYPOGRAPHY ==================== */
+    h1, h2, h3 { font-family: var(--font-display); letter-spacing: 0.03em; line-height: 1.05; }
+    h1 { font-size: clamp(3.5rem, 9vw, 8rem); }
+    h2 { font-size: clamp(2.5rem, 6vw, 5rem); }
+    h3 { font-size: clamp(1.6rem, 3vw, 2.4rem); }
+    p { font-weight: 300; color: var(--light); line-height: 1.75; }
+
+    /* ==================== UTILS ==================== */
+    .container { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+    .section { padding: 100px 0; }
+    .section-label {
+      font-family: var(--font-body);
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .section-label::before {
+      content: '';
+      display: inline-block;
+      width: 24px;
+      height: 1px;
+      background: var(--muted);
+    }
+
+    /* ==================== BUTTONS ==================== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 16px 36px;
+      font-family: var(--font-body);
+      font-size: 0.85rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      text-decoration: none;
+      border: 1px solid var(--white);
+      color: var(--black);
+      background: var(--white);
+      cursor: pointer;
+      transition: all 0.3s var(--easing);
+      position: relative;
+      overflow: hidden;
+    }
+    .btn::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: var(--black);
+      transform: translateY(101%);
+      transition: transform 0.4s var(--easing);
+    }
+    .btn span { position: relative; z-index: 1; transition: color 0.4s var(--easing); }
+    .btn svg { position: relative; z-index: 1; transition: all 0.4s var(--easing); }
+    .btn:hover::after { transform: translateY(0); }
+    .btn:hover span { color: var(--white); }
+    .btn:hover svg { stroke: var(--white); }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--white);
+    }
+    .btn-outline span { color: var(--white); }
+    .btn-outline::after { background: var(--white); }
+    .btn-outline:hover span { color: var(--black); }
+
+    /* ==================== NAV ==================== */
+    #navbar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      padding: 20px 0;
+      transition: background 0.4s, padding 0.4s, border-bottom 0.4s;
+      border-bottom: 1px solid transparent;
+    }
+    #navbar.scrolled {
+      background: rgba(8,8,8,0.95);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom-color: var(--border);
+      padding: 14px 0;
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .nav-logo {
+      font-family: var(--font-display);
+      font-size: 1.6rem;
+      letter-spacing: 0.08em;
+      color: var(--white);
+      text-decoration: none;
+    }
+    .nav-logo span { color: var(--muted); }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 36px;
+      list-style: none;
+    }
+    .nav-links a {
+      font-size: 0.75rem;
+      font-weight: 400;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--white); }
+    .nav-cta { display: none; }
+    @media (min-width: 768px) {
+      .nav-cta { display: inline-flex; }
+    }
+    .hamburger {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 4px;
+    }
+    .hamburger span {
+      display: block;
+      width: 22px;
+      height: 1px;
+      background: var(--white);
+      transition: all 0.3s;
+    }
+    @media (min-width: 900px) {
+      .hamburger { display: none; }
+    }
+    @media (max-width: 899px) {
+      .nav-links { display: none; }
+    }
+    /* Mobile menu */
+    #mobile-menu {
+      position: fixed;
+      inset: 0;
+      background: var(--black);
+      z-index: 99;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 32px;
+      transform: translateX(100%);
+      transition: transform 0.5s var(--easing);
+    }
+    #mobile-menu.open { transform: translateX(0); }
+    #mobile-menu a {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 6vw, 3rem);
+      color: var(--off-white);
+      text-decoration: none;
+      letter-spacing: 0.06em;
+      transition: color 0.2s;
+    }
+    #mobile-menu a:hover { color: var(--muted); }
+    .menu-close {
+      position: absolute;
+      top: 24px; right: 24px;
+      background: none;
+      border: none;
+      color: var(--white);
+      cursor: pointer;
+      font-size: 2rem;
+      line-height: 1;
+    }
+
+    /* ==================== HERO ==================== */
+    #hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      padding: 140px 0 80px;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 60% 60% at 80% 50%, rgba(255,255,255,0.04) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .hero-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+      background-size: 60px 60px;
+      pointer-events: none;
+      mask-image: radial-gradient(ellipse 80% 80% at 50% 50%, black, transparent);
+    }
+    .hero-content { position: relative; z-index: 1; max-width: 900px; }
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.72rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 32px;
+    }
+    .hero-dot {
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--white);
+      animation: pulse 2s ease-in-out infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.7); }
+    }
+    .hero-title {
+      margin-bottom: 28px;
+      color: var(--pure);
+    }
+    .hero-title em {
+      font-style: normal;
+      color: var(--muted);
+    }
+    .hero-sub {
+      font-size: clamp(1rem, 2vw, 1.2rem);
+      font-weight: 300;
+      color: var(--light);
+      max-width: 560px;
+      margin-bottom: 48px;
+      line-height: 1.7;
+    }
+    .hero-actions { display: flex; gap: 16px; flex-wrap: wrap; }
+    .hero-scroll {
+      position: absolute;
+      bottom: 36px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      color: var(--muted);
+      font-size: 0.65rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+    }
+    .scroll-line {
+      width: 1px;
+      height: 40px;
+      background: linear-gradient(to bottom, var(--muted), transparent);
+      animation: scrollAnim 2s ease-in-out infinite;
+    }
+    @keyframes scrollAnim {
+      0% { transform: scaleY(0); transform-origin: top; }
+      50% { transform: scaleY(1); transform-origin: top; }
+      51% { transform: scaleY(1); transform-origin: bottom; }
+      100% { transform: scaleY(0); transform-origin: bottom; }
+    }
+
+    /* ==================== STATS BAR ==================== */
+    #stats {
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 40px 0;
+      background: var(--off-black);
+    }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1px;
+    }
+    @media (min-width: 768px) {
+      .stats-grid { grid-template-columns: repeat(4, 1fr); }
+    }
+    .stat-item {
+      text-align: center;
+      padding: 24px 16px;
+      position: relative;
+    }
+    .stat-item:not(:last-child)::after {
+      content: '';
+      position: absolute;
+      top: 20%; right: 0; bottom: 20%;
+      width: 1px;
+      background: var(--border);
+    }
+    .stat-number {
+      font-family: var(--font-display);
+      font-size: clamp(2.5rem, 5vw, 3.5rem);
+      color: var(--pure);
+      letter-spacing: 0.04em;
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+    .stat-label {
+      font-size: 0.72rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    /* ==================== SOBRE ==================== */
+    #sobre { background: var(--black); }
+    .sobre-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 60px;
+    }
+    @media (min-width: 768px) {
+      .sobre-grid { grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+    }
+    .sobre-visual {
+      position: relative;
+      aspect-ratio: 4/3;
+      border: 1px solid var(--border);
+      overflow: hidden;
+    }
+    .sobre-visual-inner {
+      position: absolute;
+      inset: 0;
+      background: var(--off-black);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .sobre-logo-big {
+      font-family: var(--font-display);
+      font-size: clamp(3rem, 8vw, 6rem);
+      letter-spacing: 0.06em;
+      color: var(--dark);
+    }
+    .sobre-corner {
+      position: absolute;
+      width: 24px; height: 24px;
+      border-color: var(--subtle);
+      border-style: solid;
+    }
+    .sobre-corner.tl { top: 12px; left: 12px; border-width: 1px 0 0 1px; }
+    .sobre-corner.br { bottom: 12px; right: 12px; border-width: 0 1px 1px 0; }
+    .sobre-text h2 { color: var(--pure); margin-bottom: 24px; }
+    .sobre-text p { margin-bottom: 20px; }
+    .sobre-pillars {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-top: 36px;
+    }
+    .pillar {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 20px;
+      border: 1px solid var(--border);
+      transition: border-color 0.3s;
+    }
+    .pillar:hover { border-color: var(--subtle); }
+    .pillar-icon {
+      width: 40px; height: 40px;
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: var(--white);
+    }
+    .pillar-text { flex: 1; }
+    .pillar-text strong {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--white);
+      margin-bottom: 4px;
+    }
+    .pillar-text p { font-size: 0.85rem; margin: 0; }
+
+    /* ==================== SERVIÇOS ==================== */
+    #servicos { background: var(--off-black); }
+    .services-header { margin-bottom: 60px; }
+    .services-header h2 { color: var(--pure); }
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1px;
+      border: 1px solid var(--border);
+    }
+    @media (min-width: 640px) { .services-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 900px) { .services-grid { grid-template-columns: repeat(3, 1fr); } }
+    .service-card {
+      background: var(--off-black);
+      padding: 40px 32px;
+      border: 1px solid transparent;
+      transition: background 0.3s, border-color 0.3s;
+      cursor: default;
+      position: relative;
+      overflow: hidden;
+    }
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 2px;
+      background: var(--white);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.4s var(--easing);
+    }
+    .service-card:hover { background: var(--dark); }
+    .service-card:hover::before { transform: scaleX(1); }
+    .service-num {
+      font-family: var(--font-display);
+      font-size: 0.85rem;
+      letter-spacing: 0.15em;
+      color: var(--border);
+      margin-bottom: 20px;
+    }
+    .service-icon {
+      width: 48px; height: 48px;
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--light);
+      margin-bottom: 20px;
+      transition: border-color 0.3s, color 0.3s;
+    }
+    .service-card:hover .service-icon { border-color: var(--subtle); color: var(--white); }
+    .service-card h3 {
+      font-size: clamp(1.2rem, 2.5vw, 1.6rem);
+      color: var(--pure);
+      margin-bottom: 12px;
+    }
+    .service-card p { font-size: 0.88rem; line-height: 1.65; }
+    .service-keywords {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .kw-tag {
+      font-size: 0.62rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 4px 10px;
+    }
+
+    /* ==================== DIFERENCIAL ==================== */
+    #diferencial {
+      background: var(--pure);
+      color: var(--black);
+      padding: 120px 0;
+    }
+    #diferencial .section-label { color: rgba(0,0,0,0.35); }
+    #diferencial .section-label::before { background: rgba(0,0,0,0.35); }
+    .diff-headline {
+      font-family: var(--font-display);
+      font-size: clamp(4rem, 12vw, 10rem);
+      line-height: 1;
+      letter-spacing: 0.02em;
+      color: var(--black);
+      margin-bottom: 60px;
+    }
+    .diff-steps {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1px;
+      background: rgba(0,0,0,0.1);
+      border: 1px solid rgba(0,0,0,0.1);
+    }
+    @media (min-width: 640px) { .diff-steps { grid-template-columns: repeat(3, 1fr); } }
+    .diff-step {
+      background: var(--pure);
+      padding: 48px 36px;
+    }
+    .diff-step-num {
+      font-family: var(--font-display);
+      font-size: 5rem;
+      color: rgba(0,0,0,0.06);
+      line-height: 1;
+      margin-bottom: 16px;
+    }
+    .diff-step h3 {
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      color: var(--black);
+      margin-bottom: 12px;
+    }
+    .diff-step p { color: rgba(0,0,0,0.55); font-size: 0.9rem; }
+
+    /* ==================== PORTFÓLIO ==================== */
+    #portfolio { background: var(--black); }
+    .portfolio-header { margin-bottom: 60px; }
+    .portfolio-header h2 { color: var(--pure); }
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+    @media (min-width: 640px) { .portfolio-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 900px) { .portfolio-grid { grid-template-columns: repeat(3, 1fr); } }
+    .portfolio-card {
+      border: 1px solid var(--border);
+      overflow: hidden;
+      transition: border-color 0.3s;
+    }
+    .portfolio-card:hover { border-color: var(--subtle); }
+    .portfolio-img {
+      aspect-ratio: 3/2;
+      background: var(--dark);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--subtle);
+      font-family: var(--font-display);
+      font-size: 1rem;
+      letter-spacing: 0.1em;
+    }
+    .portfolio-img img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s var(--easing);
+    }
+    .portfolio-card:hover .portfolio-img img { transform: scale(1.05); }
+    .portfolio-body { padding: 24px; }
+    .portfolio-body h3 {
+      font-size: 1.3rem;
+      color: var(--pure);
+      margin-bottom: 8px;
+    }
+    .portfolio-body p { font-size: 0.85rem; margin-bottom: 20px; }
+    .portfolio-link {
+      font-size: 0.72rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--white);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 4px;
+      transition: border-color 0.2s, gap 0.2s;
+    }
+    .portfolio-link:hover { border-color: var(--white); gap: 14px; }
+
+    /* ==================== VÍDEO ==================== */
+    #video { background: var(--off-black); }
+    .video-inner { max-width: 800px; margin: 0 auto; text-align: center; }
+    .video-inner h2 { color: var(--pure); margin-bottom: 12px; }
+    .video-inner > p { margin-bottom: 40px; }
+    .video-wrapper {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+    .video-wrapper iframe,
+    .video-wrapper video {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+    }
+    .video-placeholder {
+      position: absolute;
+      inset: 0;
+      background: var(--dark);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      color: var(--muted);
+    }
+    .play-btn {
+      width: 64px; height: 64px;
+      border: 1px solid var(--subtle);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+      transition: background 0.3s, border-color 0.3s;
+      cursor: pointer;
+    }
+    .play-btn:hover { background: var(--white); border-color: var(--white); color: var(--black); }
+    .play-note { font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; }
+
+    /* ==================== DEPOIMENTOS ==================== */
+    #depoimentos { background: var(--black); }
+    .testimonials-header { margin-bottom: 60px; }
+    .testimonials-header h2 { color: var(--pure); }
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+    @media (min-width: 640px) { .testimonials-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 900px) { .testimonials-grid { grid-template-columns: repeat(3, 1fr); } }
+    .testimonial-card {
+      border: 1px solid var(--border);
+      padding: 36px 28px;
+      position: relative;
+      transition: border-color 0.3s;
+    }
+    .testimonial-card:hover { border-color: var(--subtle); }
+    .testimonial-quote {
+      font-family: var(--font-display);
+      font-size: 5rem;
+      color: var(--border);
+      line-height: 0.7;
+      margin-bottom: 20px;
+    }
+    .testimonial-card p {
+      font-size: 0.9rem;
+      line-height: 1.7;
+      color: var(--light);
+      margin-bottom: 24px;
+    }
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .author-avatar {
+      width: 44px; height: 44px;
+      border-radius: 50%;
+      background: var(--dark);
+      border: 1px solid var(--border);
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      color: var(--muted);
+    }
+    .author-info strong {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--white);
+      letter-spacing: 0.04em;
+    }
+    .author-info span {
+      font-size: 0.72rem;
+      color: var(--muted);
+    }
+
+    /* ==================== CTA FINAL ==================== */
+    #cta-final {
+      background: var(--off-black);
+      text-align: center;
+      padding: 140px 0;
+      position: relative;
+      overflow: hidden;
+    }
+    .cta-bg {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 50% 70% at 50% 100%, rgba(255,255,255,0.04) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    #cta-final .container { position: relative; z-index: 1; }
+    .cta-text {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 7vw, 6rem);
+      line-height: 1.1;
+      color: var(--pure);
+      margin-bottom: 16px;
+    }
+    .cta-text em {
+      font-style: normal;
+      color: var(--muted);
+    }
+    .cta-sub {
+      font-size: clamp(0.9rem, 2vw, 1.1rem);
+      color: var(--muted);
+      margin-bottom: 52px;
+    }
+
+    /* ==================== MAPA ==================== */
+    #mapa { background: var(--black); }
+    .mapa-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 48px;
+    }
+    @media (min-width: 768px) { .mapa-grid { grid-template-columns: 1fr 1.6fr; align-items: center; } }
+    .mapa-info h2 { color: var(--pure); margin-bottom: 20px; }
+    .mapa-info p { margin-bottom: 12px; }
+    .mapa-address {
+      margin-top: 28px;
+      padding: 24px;
+      border: 1px solid var(--border);
+    }
+    .mapa-address strong {
+      display: block;
+      font-size: 0.72rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .mapa-address p {
+      font-size: 0.9rem;
+      line-height: 1.6;
+    }
+    .map-wrapper {
+      border: 1px solid var(--border);
+      overflow: hidden;
+      height: 360px;
+    }
+    .map-wrapper iframe { width: 100%; height: 100%; display: block; border: none; }
+
+    /* ==================== FOOTER ==================== */
+    footer {
+      background: var(--off-black);
+      border-top: 1px solid var(--border);
+      padding: 60px 0 40px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+      margin-bottom: 60px;
+    }
+    @media (min-width: 640px) { .footer-grid { grid-template-columns: 1.5fr 1fr 1fr; } }
+    .footer-brand .nav-logo { display: block; margin-bottom: 16px; }
+    .footer-brand p { font-size: 0.85rem; }
+    .footer-col h4 {
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+    .footer-col ul { list-style: none; }
+    .footer-col ul li { margin-bottom: 10px; }
+    .footer-col ul a {
+      font-size: 0.85rem;
+      color: var(--light);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .footer-col ul a:hover { color: var(--white); }
+    .footer-bottom {
+      border-top: 1px solid var(--border);
+      padding-top: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .footer-bottom p { font-size: 0.75rem; color: var(--muted); }
+
+    /* ==================== WHATSAPP FLOATING ==================== */
+    #wa-float {
+      position: fixed;
+      bottom: 28px;
+      right: 28px;
+      z-index: 200;
+      width: 56px; height: 56px;
+      background: var(--green);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 20px rgba(37,211,102,0.35);
+      text-decoration: none;
+      transition: transform 0.3s var(--easing), box-shadow 0.3s;
+      animation: waFloat 3s ease-in-out infinite;
+    }
+    #wa-float:hover {
+      transform: scale(1.1);
+      box-shadow: 0 6px 28px rgba(37,211,102,0.55);
+      animation: none;
+    }
+    @keyframes waFloat {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
+    }
+    #wa-float svg { width: 28px; height: 28px; }
+
+    /* ==================== SCROLL REVEAL ==================== */
+    .reveal {
+      opacity: 0;
+      transform: translateY(36px);
+      transition: opacity 0.7s var(--easing), transform 0.7s var(--easing);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+    .reveal-delay-3 { transition-delay: 0.3s; }
+    .reveal-delay-4 { transition-delay: 0.4s; }
+
+    /* ==================== HERO ANIMATIONS ==================== */
+    .hero-content > * {
+      opacity: 0;
+      transform: translateY(24px);
+      animation: heroIn 0.8s var(--easing) forwards;
+    }
+    .hero-eyebrow { animation-delay: 0.1s; }
+    .hero-title { animation-delay: 0.25s; }
+    .hero-sub { animation-delay: 0.4s; }
+    .hero-actions { animation-delay: 0.55s; }
+    @keyframes heroIn {
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <nav id="navbar">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="#" class="nav-logo">LA<span>.</span>SOCIAL</a>
+
+        <ul class="nav-links">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#portfolio">Clientes</a></li>
+          <li><a href="#depoimentos">Resultados</a></li>
+          <li><a href="#mapa">Contato</a></li>
+        </ul>
+
+        <a href="https://wa.me/5511993713731" target="_blank" rel="noopener" class="btn nav-cta">
+          <span>Falar no WhatsApp</span>
+        </a>
+
+        <div class="hamburger" id="ham-btn" aria-label="Menu" role="button" tabindex="0">
+          <span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" role="dialog" aria-modal="true">
+    <button class="menu-close" id="menu-close" aria-label="Fechar menu">×</button>
+    <a href="#sobre" class="mob-link">Sobre</a>
+    <a href="#servicos" class="mob-link">Serviços</a>
+    <a href="#portfolio" class="mob-link">Clientes</a>
+    <a href="#depoimentos" class="mob-link">Resultados</a>
+    <a href="#mapa" class="mob-link">Contato</a>
+    <a href="https://wa.me/5511993713731" target="_blank" rel="noopener">WhatsApp →</a>
+  </div>
+
+  <!-- ==================== HERO ==================== -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          <span class="hero-dot"></span>
+          Agência de Marketing Digital · Mogi das Cruzes
+        </div>
+        <!-- h1 para SEO local -->
+        <h1 class="hero-title">
+          Se sua empresa não aparece<br>
+          <em>no Google,</em><br>
+          ela não existe.
+        </h1>
+        <p class="hero-sub">
+          Transformo perfis comuns em máquinas de gerar clientes todos os dias.<br>
+          Especialistas em Google Meu Negócio, SEO local e Tráfego Pago em Mogi das Cruzes.
+        </p>
+        <div class="hero-actions">
+          <a href="https://wa.me/5511993713731" target="_blank" rel="noopener" class="btn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            <span>Falar no WhatsApp</span>
+          </a>
+          <a href="#servicos" class="btn btn-outline">
+            <span>Ver Serviços</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <span class="scroll-line"></span>
+    </div>
+  </section>
+
+  <!-- ==================== STATS ==================== -->
+  <section id="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item reveal">
+          <div class="stat-number" data-count="150">0</div>
+          <div class="stat-label">Clientes Atendidos</div>
+        </div>
+        <div class="stat-item reveal reveal-delay-1">
+          <div class="stat-number" data-count="98">0</div>
+          <div class="stat-label">% de Satisfação</div>
+        </div>
+        <div class="stat-item reveal reveal-delay-2">
+          <div class="stat-number" data-count="4">0</div>
+          <div class="stat-label">Anos de Experiência</div>
+        </div>
+        <div class="stat-item reveal reveal-delay-3">
+          <div class="stat-number" data-count="300">0</div>
+          <div class="stat-label">Perfis Posicionados</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SOBRE ==================== -->
+  <section id="sobre" class="section">
+    <div class="container">
+      <div class="sobre-grid">
+        <div class="sobre-visual reveal">
+          <div class="sobre-visual-inner">
+            <span class="sobre-logo-big">LA</span>
+          </div>
+          <div class="sobre-corner tl"></div>
+          <div class="sobre-corner br"></div>
+        </div>
+        <div class="sobre-text">
+          <div class="section-label reveal">Sobre a Agência</div>
+          <!-- h2 para SEO: Agência de marketing digital em Mogi das Cruzes -->
+          <h2 class="reveal">Agência de marketing digital em Mogi das Cruzes</h2>
+          <p class="reveal reveal-delay-1">
+            A <strong style="color:var(--white)">LA Social Mídia</strong> é especializada em posicionar empresas locais no topo do Google. Mais visibilidade significa mais ligações, mais visitas e mais vendas — todos os dias.
+          </p>
+          <p class="reveal reveal-delay-2">
+            Trabalhamos com estratégia, dados e criatividade para transformar sua presença digital numa verdadeira máquina de geração de clientes.
+          </p>
+          <div class="sobre-pillars">
+            <div class="pillar reveal reveal-delay-1">
+              <div class="pillar-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              </div>
+              <div class="pillar-text">
+                <strong>Visibilidade</strong>
+                <p>Sua empresa aparece na hora certa, para o cliente certo.</p>
+              </div>
+            </div>
+            <div class="pillar reveal reveal-delay-2">
+              <div class="pillar-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <div class="pillar-text">
+                <strong>Credibilidade</strong>
+                <p>Avaliações, fotos e conteúdo que constroem confiança real.</p>
+              </div>
+            </div>
+            <div class="pillar reveal reveal-delay-3">
+              <div class="pillar-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <div class="pillar-text">
+                <strong>Autoridade</strong>
+                <p>Posicionamento que faz sua marca ser referência na região.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SERVIÇOS ==================== -->
+  <section id="servicos" class="section">
+    <div class="container">
+      <div class="services-header">
+        <div class="section-label reveal">O que fazemos</div>
+        <h2 class="reveal" style="color:var(--pure)">Serviços para empresas<br>em Mogi das Cruzes</h2>
+      </div>
+      <div class="services-grid">
+
+        <!-- Serviço 1: Google Meu Negócio -->
+        <div class="service-card reveal">
+          <div class="service-num">01</div>
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <h3>Google Meu Negócio</h3>
+          <p>Otimização completa do seu perfil no Google Maps para aparecer nas buscas locais e atrair clientes da sua região todos os dias.</p>
+          <div class="service-keywords">
+            <span class="kw-tag">SEO Local</span>
+            <span class="kw-tag">Google Maps</span>
+            <span class="kw-tag">Mogi das Cruzes</span>
+          </div>
+        </div>
+
+        <!-- Serviço 2: Instagram -->
+        <div class="service-card reveal reveal-delay-1">
+          <div class="service-num">02</div>
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </div>
+          <h3>Gestão de Instagram</h3>
+          <p>Gerenciamento profissional do Instagram: feed estratégico, stories, reels e engajamento para transformar seguidores em clientes em Mogi das Cruzes.</p>
+          <div class="service-keywords">
+            <span class="kw-tag">Instagram Mogi</span>
+            <span class="kw-tag">Conteúdo</span>
+          </div>
+        </div>
+
+        <!-- Serviço 3: Videomaker -->
+        <div class="service-card reveal reveal-delay-2">
+          <div class="service-num">03</div>
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+          </div>
+          <h3>Videomaker</h3>
+          <p>Produção de vídeos profissionais para redes sociais, Google Meu Negócio e campanhas — conteúdo que converte visualização em venda.</p>
+          <div class="service-keywords">
+            <span class="kw-tag">Vídeo</span>
+            <span class="kw-tag">Reels</span>
+            <span class="kw-tag">Produção</span>
+          </div>
+        </div>
+
+        <!-- Serviço 4: Meta Ads -->
+        <div class="service-card reveal">
+          <div class="service-num">04</div>
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg>
+          </div>
+          <h3>Tráfego Pago Meta Ads</h3>
+          <p>Campanhas no Facebook e Instagram segmentadas para sua região. Anúncios que chegam a quem já quer comprar de você em Mogi das Cruzes.</p>
+          <div class="service-keywords">
+            <span class="kw-tag">Meta Ads</span>
+            <span class="kw-tag">Tráfego Pago Mogi</span>
+          </div>
+        </div>
+
+        <!-- Serviço 5: Google Ads -->
+        <div class="service-card reveal reveal-delay-1">
+          <div class="service-num">05</div>
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v3l2 2"/></svg>
+          </div>
+          <h3>Tráfego Pago Google Ads</h3>
+          <p>Apareça no topo do Google quando alguém na sua cidade busca exatamente o que você oferece. ROI mensurável e crescimento constante.</p>
+          <div class="service-keywords">
+            <span class="kw-tag">Google Ads</span>
+            <span class="kw-tag">Search</span>
+            <span class="kw-tag">Mogi</span>
+          </div>
+        </div>
+
+        <!-- Card extra: CTA -->
+        <div class="service-card reveal reveal-delay-2" style="display:flex;flex-direction:column;justify-content:center;background:var(--dark);">
+          <div class="service-num">+</div>
+          <h3 style="margin-bottom:16px;">Pronto para aparecer no Google?</h3>
+          <p style="font-size:0.85rem;margin-bottom:24px;">Fale com um especialista agora e receba um diagnóstico gratuito do seu negócio.</p>
+          <a href="https://wa.me/5511993713731" target="_blank" rel="noopener" class="btn btn-outline" style="align-self:flex-start">
+            <span>Diagnóstico grátis</span>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== DIFERENCIAL ==================== -->
+  <section id="diferencial">
+    <div class="container">
+      <div class="section-label reveal">Nosso método</div>
+      <div class="diff-headline reveal">
+        Mostre.<br>Prove.<br>Venda.
+      </div>
+      <div class="diff-steps">
+        <div class="diff-step reveal">
+          <div class="diff-step-num">01</div>
+          <h3>Mostre</h3>
+          <p>Colocamos sua empresa na frente de quem já está buscando o que você vende — Google, Maps, Instagram e além.</p>
+        </div>
+        <div class="diff-step reveal reveal-delay-1">
+          <div class="diff-step-num">02</div>
+          <h3>Prove</h3>
+          <p>Avaliações reais, fotos profissionais e conteúdo consistente constroem a confiança que transforma curiosos em compradores.</p>
+        </div>
+        <div class="diff-step reveal reveal-delay-2">
+          <div class="diff-step-num">03</div>
+          <h3>Venda</h3>
+          <p>Com visibilidade e credibilidade estabelecidas, as vendas chegam de forma previsível — todos os meses, todo mês.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PORTFÓLIO ==================== -->
+  <section id="portfolio" class="section">
+    <div class="container">
+      <div class="portfolio-header">
+        <div class="section-label reveal">Clientes</div>
+        <h2 class="reveal" style="color:var(--pure)">Empresas que posicionamos<br>no Google</h2>
+      </div>
+      <div class="portfolio-grid">
+
+        <!-- Card 1 -->
+        <div class="portfolio-card reveal">
+          <div class="portfolio-img" style="font-size:0.75rem;letter-spacing:0.18em;">FOTO DO CLIENTE</div>
+          <div class="portfolio-body">
+            <h3>Cliente 01</h3>
+            <p>Aumento de 280% nas visualizações do perfil em apenas 60 dias com otimização no Google Meu Negócio.</p>
+            <a href="https://wa.me/5511993713731" target="_blank" rel="noopener" class="portfolio-link">
+              Ver resultado →
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="portfolio-card reveal reveal-delay-1">
+          <div class="portfolio-img" style="font-size:0.75rem;letter-spacing:0.18em;">FOTO DO CLIENTE</div>
+          <div class="portfolio-body">
+            <h3>Cliente 02</h3>
+            <p>De zero para 1.200 seguidores qualificados no Instagram em 3 meses com gestão profissional de conteúdo.</p>
+            <a href="https://wa.me/5511993713731" target="_blank" rel="noopener" class="portfolio-link">
+              Ver resultado →
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="portfolio-card reveal reveal-delay-2">
+          <div class="portfolio-img" style="font-size:0.75rem;letter-spacing:0.18em;">FOTO DO CLIENTE</div>
+          <div class="portfolio-body">
+            <h3>Cliente 03</h3>
+            <p>ROAS de 4,2x em campanha de Google Ads local para negócio de serviços em Mogi das Cruzes.</p>
+            <a href="https://wa.me/5511993713731" target="_blank" rel="noopener" class="portfolio-link">
+              Ver resultado →
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== VÍDEO ==================== -->
+  <section id="video" class="section">
+    <div class="container">
+      <div class="video-inner">
+        <div class="section-label reveal" style="justify-content:center">Na prática</div>
+        <h2 class="reveal">Veja como posicionamos<br>empresas no Google</h2>
+        <p class="reveal reveal-delay-1">Assista ao vídeo e entenda como o nosso método funciona na prática.</p>
+        <div class="video-wrapper reveal reveal-delay-2">
+          <!--
+            INSTRUÇÃO: Substitua o src abaixo pelo link embed do seu vídeo no YouTube.
+            Exemplo: https://www.youtube.com/embed/SEU_VIDEO_ID
+          -->
+          <div class="video-placeholder">
+            <div class="play-btn">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            </div>
+            <span class="play-note">Seu vídeo aqui · Adicione o link do YouTube</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== DEPOIMENTOS ==================== -->
+  <section id="depoimentos" class="section">
+    <div class="container">
+      <div class="testimonials-header">
+        <div class="section-label reveal">Depoimentos</div>
+        <h2 class="reveal" style="color:var(--pure)">O que nossos clientes dizem</h2>
+      </div>
+      <div class="testimonials-grid">
+
+        <div class="testimonial-card reveal">
+          <div class="testimonial-quote">"</div>
+          <p>Antes eu era invisível no Google. Depois de 45 dias com a LA Social Mídia, meu telefone não para de tocar. Melhor investimento que fiz para o meu negócio.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">C</div>
+            <div class="author-info">
+              <strong>Carlos Mendes</strong>
+              <span>Proprietário · Restaurante em Mogi das Cruzes</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal reveal-delay-1">
+          <div class="testimonial-quote">"</div>
+          <p>A gestão do Instagram transformou minha clínica. As pacientes chegam já sabendo do meu trabalho, a abordagem mudou completamente. Altamente recomendado.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">A</div>
+            <div class="author-info">
+              <strong>Ana Paula Costa</strong>
+              <span>Dentista · Mogi das Cruzes</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal reveal-delay-2">
+          <div class="testimonial-quote">"</div>
+          <p>O tráfego pago deles é cirúrgico. Apareço na hora exata em que o cliente está procurando. O retorno sobre o investimento é real e mensurável.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">R</div>
+            <div class="author-info">
+              <strong>Roberto Lima</strong>
+              <span>Empresário · Serviços em Mogi</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CTA FINAL ==================== -->
+  <section id="cta-final">
+    <div class="cta-bg"></div>
+    <div class="container">
+      <div class="section-label reveal" style="justify-content:center">Ação imediata</div>
+      <div class="cta-text reveal">
+        Enquanto você pensa,<br>
+        <em>seu concorrente</em><br>
+        aparece no Google.
+      </div>
+      <p class="cta-sub reveal reveal-delay-1">Cada dia sem visibilidade é um cliente a menos. Fale com a gente agora.</p>
+      <a href="https://wa.me/5511993713731" target="_blank" rel="noopener" class="btn reveal reveal-delay-2">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        <span>Quero aparecer no Google</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ==================== MAPA ==================== -->
+  <section id="mapa" class="section">
+    <div class="container">
+      <div class="mapa-grid">
+        <div class="mapa-info">
+          <div class="section-label reveal">Localização</div>
+          <h2 class="reveal">Estamos em<br>Mogi das Cruzes</h2>
+          <p class="reveal reveal-delay-1">Atendemos empresas em Mogi das Cruzes e toda a região do Alto Tietê. Agende uma visita ou fale pelo WhatsApp.</p>
+          <div class="mapa-address reveal reveal-delay-2">
+            <strong>Endereço</strong>
+            <p>Rua Luzia dos Santos Cardoso, 108<br>Casa 01 – Vila São Paulo<br>Mogi das Cruzes – SP</p>
+          </div>
+          <br>
+          <a href="https://wa.me/5511993713731" target="_blank" rel="noopener" class="btn btn-outline reveal reveal-delay-3">
+            <span>Falar pelo WhatsApp</span>
+          </a>
+        </div>
+        <div class="map-wrapper reveal reveal-delay-1">
+          <!--
+            Google Maps embed — Rua Luzia dos Santos Cardoso, 108, Vila São Paulo, Mogi das Cruzes
+          -->
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3658.5!2d-46.189!3d-23.524!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce5e5a9d9a5ab5%3A0x1!2sRua+Luzia+dos+Santos+Cardoso%2C+108+-+Vila+S%C3%A3o+Paulo%2C+Mogi+das+Cruzes+-+SP!5e0!3m2!1spt-BR!2sbr!4v1700000000000"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="LA Social Mídia — Localização em Mogi das Cruzes">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo">LA<span>.</span>SOCIAL</a>
+          <p>Agência de marketing digital especializada em Google Meu Negócio e tráfego pago em Mogi das Cruzes.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Serviços</h4>
+          <ul>
+            <li><a href="#servicos">Google Meu Negócio</a></li>
+            <li><a href="#servicos">Gestão de Instagram</a></li>
+            <li><a href="#servicos">Videomaker</a></li>
+            <li><a href="#servicos">Meta Ads</a></li>
+            <li><a href="#servicos">Google Ads</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contato</h4>
+          <ul>
+            <li><a href="https://wa.me/5511993713731" target="_blank" rel="noopener">(11) 99371-3731</a></li>
+            <li><a href="#mapa">Mogi das Cruzes – SP</a></li>
+            <li><a href="#depoimentos">Depoimentos</a></li>
+            <li><a href="#portfolio">Clientes</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 LA Social Mídia. Todos os direitos reservados.</p>
+        <p>Agência de Marketing Digital em Mogi das Cruzes</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== WHATSAPP FLUTUANTE ==================== -->
+  <a id="wa-float" href="https://wa.me/5511993713731" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/>
+    </svg>
+  </a>
+
+  <!-- ==================== JAVASCRIPT ==================== -->
+  <script>
+    // --- Navbar scroll ---
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 40);
+    }, { passive: true });
+
+    // --- Mobile menu ---
+    const hamBtn = document.getElementById('ham-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuClose = document.getElementById('menu-close');
+
+    hamBtn.addEventListener('click', () => mobileMenu.classList.add('open'));
+    menuClose.addEventListener('click', () => mobileMenu.classList.remove('open'));
+
+    // Fechar ao clicar em link no menu mobile
+    document.querySelectorAll('#mobile-menu a').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.remove('open'));
+    });
+
+    // --- Scroll Reveal (IntersectionObserver) ---
+    const revealEls = document.querySelectorAll('.reveal');
+    const revealObs = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          revealObs.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+    revealEls.forEach(el => revealObs.observe(el));
+
+    // --- Counter animation ---
+    const counters = document.querySelectorAll('[data-count]');
+    const countObs = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          const target = +e.target.dataset.count;
+          const suffix = e.target.dataset.suffix || (target === 98 ? '%' : '+');
+          let current = 0;
+          const step = Math.ceil(target / 60);
+          const timer = setInterval(() => {
+            current = Math.min(current + step, target);
+            e.target.textContent = current + (current === target ? suffix : '');
+            if (current >= target) clearInterval(timer);
+          }, 24);
+          countObs.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.5 });
+    counters.forEach(c => countObs.observe(c));
+
+    // Ajuste de sufixos por stat
+    document.querySelectorAll('.stat-number').forEach(el => {
+      const n = +el.dataset.count;
+      if (n === 98) el.dataset.suffix = '%';
+      else if (n === 4) el.dataset.suffix = ' anos';
+      else el.dataset.suffix = '+';
+    });
+  </script>
+
+</body>
+</html>
